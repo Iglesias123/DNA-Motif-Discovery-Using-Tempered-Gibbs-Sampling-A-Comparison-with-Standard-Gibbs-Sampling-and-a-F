@@ -1,29 +1,29 @@
 == RECOVERY mean±std ==
   0% kmer: 1.000±0.000  gibbs: 0.990±0.026  tempered: 0.995±0.015
  10% kmer: 0.927±0.050  gibbs: 0.927±0.050  tempered: 0.927±0.050
- 20% kmer: 0.555±0.317  gibbs: 0.723±0.092  tempered: 0.710±0.093
- 30% kmer: 0.240±0.250  gibbs: 0.348±0.234  tempered: 0.287±0.259
- 40% kmer: 0.098±0.085  gibbs: 0.168±0.115  tempered: 0.195±0.113
+ 20% kmer: 0.590±0.286  gibbs: 0.723±0.092  tempered: 0.710±0.093
+ 30% kmer: 0.182±0.221  gibbs: 0.348±0.234  tempered: 0.287±0.259
+ 40% kmer: 0.120±0.094  gibbs: 0.168±0.115  tempered: 0.195±0.113
 == EXACT mean±std ==
   0% kmer: 1.000±0.000  gibbs: 0.650±0.489  tempered: 0.800±0.410
  10% kmer: 0.917±0.049  gibbs: 0.512±0.477  tempered: 0.645±0.436
- 20% kmer: 0.432±0.392  gibbs: 0.635±0.242  tempered: 0.603±0.275
- 30% kmer: 0.177±0.275  gibbs: 0.210±0.250  tempered: 0.178±0.254
- 40% kmer: 0.008±0.018  gibbs: 0.010±0.035  tempered: 0.043±0.067
+ 20% kmer: 0.455±0.388  gibbs: 0.635±0.242  tempered: 0.603±0.275
+ 30% kmer: 0.123±0.241  gibbs: 0.210±0.250  tempered: 0.178±0.254
+ 40% kmer: 0.015±0.029  gibbs: 0.010±0.035  tempered: 0.043±0.067
 == CONSENSUS mean±std ==
   0% kmer: 1.000±0.000  gibbs: 0.744±0.371  tempered: 0.863±0.289
  10% kmer: 1.000±0.000  gibbs: 0.619±0.441  tempered: 0.744±0.407
- 20% kmer: 0.700±0.354  gibbs: 0.894±0.251  tempered: 0.863±0.289
- 30% kmer: 0.463±0.314  gibbs: 0.569±0.340  tempered: 0.512±0.337
- 40% kmer: 0.231±0.142  gibbs: 0.244±0.154  tempered: 0.375±0.226
+ 20% kmer: 0.700±0.368  gibbs: 0.894±0.251  tempered: 0.863±0.289
+ 30% kmer: 0.406±0.316  gibbs: 0.569±0.340  tempered: 0.512±0.337
+ 40% kmer: 0.219±0.140  gibbs: 0.244±0.154  tempered: 0.375±0.226
 == paired tests ==
 0%: temp-std=+0.005 p=0.480 W/L/T(temp vs std)=(3, 2, 15) | temp-kmer=-0.005 p=0.157 WLT=(0, 2, 18) | std-kmer=-0.010 p=0.102 WLT=(0, 3, 17)
 10%: temp-std=+0.000 p=1.000 W/L/T(temp vs std)=(3, 3, 14) | temp-kmer=+0.000 p=0.932 WLT=(3, 4, 13) | std-kmer=+0.000 p=1.000 WLT=(5, 5, 10)
-20%: temp-std=-0.013 p=0.414 W/L/T(temp vs std)=(4, 6, 10) | temp-kmer=+0.155 p=0.233 WLT=(8, 7, 5) | std-kmer=+0.167 p=0.048 WLT=(10, 4, 6)
-30%: temp-std=-0.060 p=0.105 W/L/T(temp vs std)=(5, 10, 5) | temp-kmer=+0.048 p=0.687 WLT=(9, 8, 3) | std-kmer=+0.108 p=0.009 WLT=(11, 6, 3)
-40%: temp-std=+0.027 p=0.336 W/L/T(temp vs std)=(10, 8, 2) | temp-kmer=+0.098 p=0.009 WLT=(15, 4, 1) | std-kmer=+0.070 p=0.088 WLT=(10, 7, 3)
+20%: temp-std=-0.013 p=0.414 W/L/T(temp vs std)=(4, 6, 10) | temp-kmer=+0.120 p=0.348 WLT=(8, 7, 5) | std-kmer=+0.133 p=0.078 WLT=(10, 4, 6)
+30%: temp-std=-0.060 p=0.105 W/L/T(temp vs std)=(5, 10, 5) | temp-kmer=+0.105 p=0.338 WLT=(8, 8, 4) | std-kmer=+0.165 p=0.010 WLT=(11, 5, 4)
+40%: temp-std=+0.027 p=0.336 W/L/T(temp vs std)=(10, 8, 2) | temp-kmer=+0.075 p=0.039 WLT=(12, 5, 3) | std-kmer=+0.048 p=0.305 WLT=(11, 7, 2)
 == runtime (s/dataset, mean) ==
-kmer 0.0077
-gibbs 2.8334
-tempered 2.8362
+kmer 0.0143
+gibbs 5.0965
+tempered 5.3235
 == single start 30% (30 datasets) == std=0.323 temp=0.270 diff=-0.053 p=0.124 WLT(temp vs std)=(9, 18, 3)

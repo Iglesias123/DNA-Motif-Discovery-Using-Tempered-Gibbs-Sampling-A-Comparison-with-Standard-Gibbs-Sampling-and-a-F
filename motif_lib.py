@@ -103,7 +103,7 @@ def frequent_kmer(seqs, width):
     cnt = Counter()
     for s in seqs:
         cnt.update({s[k:k + width] for k in range(len(s) - width + 1)})
-    top = cnt.most_common(1)[0][0]
+    top = min(cnt.items(), key=lambda kv: (-kv[1], kv[0]))[0]
     tv = encode(top)
     starts = []
     for s in seqs:
