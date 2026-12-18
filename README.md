@@ -57,11 +57,15 @@ overlaps the 3D views):
 - **Score history & recovery**: total log-odds per sweep for both samplers with the k-mer score as a
   dashed line, plus recovery bars for all three methods.
 
+
 Interaction: drag any 3D view to rotate all three together, scroll to zoom, the expand button on a
 panel enlarges it to the full area, the left-arrow button hides the controls, "Reset 3D view" restores
 the default angle.
 
 Controls: Run/Pause, Step, Restart (same data, new random start), New data, speed, T0, alpha (live),
 mutation rate, sequences, length.
+
+## Experimental Setup
+<img width="410" height="191" alt="image" src="https://github.com/user-attachments/assets/5a12c241-4cd9-4fec-804c-0d2f002743e9" />
 
 
