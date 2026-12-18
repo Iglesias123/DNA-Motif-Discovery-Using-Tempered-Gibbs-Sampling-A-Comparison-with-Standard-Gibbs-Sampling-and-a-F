@@ -66,6 +66,20 @@ Controls: Run/Pause, Step, Restart (same data, new random start), New data, spee
 mutation rate, sequences, length.
 
 ## Experimental Setup
-<img width="410" height="191" alt="image" src="https://github.com/user-attachments/assets/5a12c241-4cd9-4fec-804c-0d2f002743e9" />
+
+Mutation rate 10%
+
+<img width="959" height="448" alt="image" src="https://github.com/user-attachments/assets/ac679078-8e42-4c90-b559-0e51ec9b61ce" />
+
+Mutation rate 20%
+
+<img width="955" height="449" alt="image" src="https://github.com/user-attachments/assets/966f9954-658a-44ca-ba80-d3f79b775467" />
+
+Mutation rate 30%
+
+<img width="959" height="450" alt="image" src="https://github.com/user-attachments/assets/c8fdf1ad-5fae-457b-8f48-f9d6534f082e" />
 
 
+Mutation rate 40%
+
+<img width="959" height="449" alt="image" src="https://github.com/user-attachments/assets/0774a021-3435-4e6f-b074-cec8b959f09e" />
